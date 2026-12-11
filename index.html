@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#10251d">
+  <title>Adventure Track | Open World</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="loading" class="screen">
+    <div class="loader-mark">AT</div>
+    <div class="loader-title">ADVENTURE TRACK</div>
+    <div class="loader-sub">A WORLD WAITING TO BE DISCOVERED</div>
+    <div class="progress"><i></i></div>
+  </div>
+
+  <div id="game-ui">
+    <header class="topbar">
+      <div class="identity"><div class="monogram">AT</div><div><b>ADVENTURE TRACK</b><small>OPEN WORLD EXPLORATION</small></div></div>
+      <div class="place"><i></i><span id="place-name">EMERALD VALLEY</span></div>
+      <button id="pause-button" class="icon-button" aria-label="Pause">Ⅱ</button>
+    </header>
+    <div class="desktop-help">
+      <span><kbd>W A S D</kbd> MOVE</span><span><kbd>SHIFT</kbd> RUN</span><span><kbd>SPACE</kbd> JUMP</span><span>DRAG TO LOOK · WHEEL TO ZOOM</span>
+    </div>
+    <div id="toast">Explore the valley and discover the forgotten temple.</div>
+    <div id="mobile-ui">
+      <div class="joystick-area">
+        <div class="joy-base" id="joy-base"><div class="joy-stick" id="joy-stick"></div></div>
+      </div>
+      <div class="mobile-actions">
+        <button id="run-button" class="touch-button">RUN</button>
+        <button id="jump-button" class="touch-button jump">JUMP</button>
+      </div>
+      <div class="look-hint">DRAG ANYWHERE ELSE TO LOOK AROUND</div>
+    </div>
+  </div>
+
+  <section id="welcome" class="screen">
+    <div class="welcome-card">
+      <div class="kicker">YOUR JOURNEY BEGINS HERE</div>
+      <h1>ADVENTURE<br><em>TRACK</em></h1>
+      <p>Discover a vast green valley of ancient forests, winding rivers, mountain waterfalls, quiet villages and a forgotten stone temple.</p>
+      <button id="play-button">ENTER THE WORLD <span>↗</span></button>
+      <div class="welcome-note">THIRD-PERSON EXPLORATION · DESKTOP & MOBILE</div>
+    </div>
+  </section>
+
+  <section id="pause-menu" class="screen hidden">
+    <div class="pause-card">
+      <div class="kicker">TAKE A BREATH</div><h2>WORLD PAUSED</h2>
+      <button id="resume-button">RESUME EXPLORATION</button>
+      <button id="restart-button" class="secondary">RETURN TO START</button>
+    </div>
+  </section>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
